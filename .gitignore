@@ -1,0 +1,96 @@
+# ==========================================
+# .gitignore for a C++ / SFML mini game
+# (MSP Tech Club - Game Committee)
+# ==========================================
+
+# ---------- Build folders ----------
+build/
+Build/
+bin/
+obj/
+out/
+Debug/
+Release/
+x64/
+x86/
+cmake-build-*/
+
+# ---------- Compiled files ----------
+*.o
+*.obj
+*.exe
+*.out
+*.app
+*.a
+*.lib
+*.so
+*.dylib
+*.pdb
+*.ilk
+*.exp
+
+# ---------- Visual Studio ----------
+.vs/
+*.user
+*.suo
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+*.ipch
+*.aps
+*.tlog
+*.log
+*.idb
+
+# ---------- Visual Studio Code ----------
+.vscode/*
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/c_cpp_properties.json
+
+# ---------- Code::Blocks ----------
+*.depend
+*.layout
+*.cbp.mak
+
+# ---------- CLion / JetBrains ----------
+.idea/
+
+# ---------- CMake ----------
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+install_manifest.txt
+Makefile.cmake
+
+# ---------- Debug / crash files ----------
+*.dmp
+core
+core.*
+
+# ---------- OS junk files ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- Temporary / backup files ----------
+*.tmp
+*.bak
+*.swp
+*~
+
+# ==========================================
+# SFML specific
+# ==========================================
+# Do NOT ignore your game assets (images, fonts, sounds).
+# They are not listed here on purpose, so Git keeps them:
+#   assets/  *.png  *.jpg  *.ttf  *.wav  *.ogg
+
+# SFML .dll files (Windows) are needed to RUN the game, but they are
+# large binaries. By default we keep them out of Git.
+# Each member should download SFML from https://www.sfml-dev.org/download.php
+# If you WANT to share them with the team, delete the next 2 lines.
+*.dll
+!openal32.dll
